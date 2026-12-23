@@ -1,0 +1,9 @@
+# batt-junit-tsv (kelalton7) local ignores
+.obsidian/workspace.json
+.DS_Store
+.direnv/
+dist/
+.idea/
+*.swo
+coverage/
+*.log
