@@ -1,0 +1,1 @@
+Reads thresholds from a TOML config, summarizes JUnit XML runs alongside battery drain as TSV, and exits nonzero on breaches.
